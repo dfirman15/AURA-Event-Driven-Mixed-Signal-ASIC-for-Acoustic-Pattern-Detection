@@ -196,7 +196,7 @@ spiceprefix=X
 }
 C {symbols/pfet_03v3.sym} 490 -410 0 1 {name=Mq4
 L=0.28u
-W=3.5u
+W=1.5u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -210,7 +210,7 @@ spiceprefix=X
 }
 C {symbols/pfet_03v3.sym} 570 -410 0 0 {name=Mq5
 L=0.28u
-W=3.5u
+W=1.5u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -258,7 +258,7 @@ C {ipin.sym} 720 -270 2 0 {name=p4 lab=INP}
 C {opin.sym} 1000 -300 0 0 {name=p6 lab=Q_BAR}
 C {symbols/pfet_03v3.sym} 20 -200 2 1 {name=Mq6
 L=4u
-W=2u
+W=4u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"

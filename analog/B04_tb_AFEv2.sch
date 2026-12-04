@@ -11,7 +11,6 @@ N -60 180 -30 180 {lab=0}
 N -30 -20 320 -20 {lab=#net1}
 N -30 180 320 180 {lab=0}
 N 320 80 320 180 {lab=0}
-N 870 60 920 60 {lab=#net2}
 N 470 20 470 30 {lab=Venv}
 N 320 180 530 180 {lab=0}
 N 530 100 530 180 {lab=0}
@@ -20,8 +19,8 @@ N 860 180 870 80 {lab=0}
 N 870 -20 870 20 {lab=#net1}
 N 320 -20 870 -20 {lab=#net1}
 N 870 40 910 40 {lab=Vout}
-N 530 20 570 20 {lab=#net3}
-N 530 20 530 40 {lab=#net3}
+N 530 20 570 20 {lab=#net2}
+N 530 20 530 40 {lab=#net2}
 N 550 40 570 40 {lab=Venv}
 N 550 10 550 40 {lab=Venv}
 N 500 10 550 10 {lab=Venv}
@@ -34,18 +33,13 @@ N -900 150 -900 180 {lab=0}
 N -900 -20 -460 -20 {lab=#net1}
 N -900 -20 -900 90 {lab=#net1}
 N -820 150 -820 180 {lab=0}
-N -760 110 -760 120 {lab=#net4}
+N -760 110 -760 120 {lab=#net3}
 N -50 310 670 310 {lab=VbiasP}
-N 710 340 940 340 {lab=#net2}
-N 940 60 940 340 {lab=#net2}
-N 920 60 940 60 {lab=#net2}
-N 710 -20 710 280 {lab=#net1}
-N 710 280 710 310 {lab=#net1}
 N 320 80 470 80 {lab=0}
 N 470 50 470 80 {lab=0}
 N 470 -20 470 10 {lab=#net1}
-N -760 100 -760 110 {lab=#net4}
-N -760 100 -670 100 {lab=#net4}
+N -760 100 -760 110 {lab=#net3}
+N -760 100 -670 100 {lab=#net3}
 N -500 -20 -500 260 {lab=#net1}
 N -500 320 -430 320 {lab=0}
 N -430 180 -430 320 {lab=0}
@@ -63,8 +57,8 @@ N -310 250 -290 250 {lab=Vlna}
 N -250 90 -230 90 {lab=Vlna}
 N -230 80 -230 90 {lab=Vlna}
 N -230 80 -210 80 {lab=Vlna}
-N -370 90 -310 90 {lab=#net5}
-N -370 90 -370 100 {lab=#net5}
+N -370 90 -310 90 {lab=#net4}
+N -370 90 -370 100 {lab=#net4}
 N -500 280 -470 280 {lab=VbiasP}
 N -470 80 -470 280 {lab=VbiasP}
 N -670 80 -470 80 {lab=VbiasP}
@@ -99,17 +93,17 @@ N -860 70 -800 70 {lab=0}
 N -800 70 -750 70 {lab=0}
 N -800 70 -800 150 {lab=0}
 N -820 150 -800 150 {lab=0}
-N -860 -120 -860 10 {lab=#net6}
-N -860 -120 -180 -120 {lab=#net6}
-N -180 -120 -180 20 {lab=#net6}
-N -800 -110 -800 10 {lab=#net7}
-N -800 -110 -190 -110 {lab=#net7}
-N -190 -110 -190 40 {lab=#net7}
-N -190 40 -180 40 {lab=#net7}
-N -750 -100 -750 10 {lab=#net8}
-N -750 -100 -200 -100 {lab=#net8}
-N -200 -100 -200 60 {lab=#net8}
-N -200 60 -180 60 {lab=#net8}
+N -860 -120 -860 10 {lab=#net5}
+N -860 -120 -180 -120 {lab=#net5}
+N -180 -120 -180 20 {lab=#net5}
+N -800 -110 -800 10 {lab=#net6}
+N -800 -110 -190 -110 {lab=#net6}
+N -190 -110 -190 40 {lab=#net6}
+N -190 40 -180 40 {lab=#net6}
+N -750 -100 -750 10 {lab=#net7}
+N -750 -100 -200 -100 {lab=#net7}
+N -200 -100 -200 60 {lab=#net7}
+N -200 60 -180 60 {lab=#net7}
 N 120 10 120 20 {lab=#net1}
 N 120 40 140 40 {lab=Vbpf}
 N 120 60 120 120 {lab=0}
@@ -117,6 +111,9 @@ N 120 -20 120 10 {lab=#net1}
 N 140 10 140 40 {lab=Vbpf}
 N 140 10 170 10 {lab=Vbpf}
 N -190 310 -50 310 {lab=VbiasP}
+N 670 60 670 310 {lab=VbiasP}
+N 570 60 670 60 {lab=VbiasP}
+N 870 60 870 80 {lab=0}
 C {code_shown.sym} -560 -270 0 0 {name=include1 only_toplevel=false value=".include /foss/pdks/ciel/gf180mcu/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/gf180mcuD/libs.tech/ngspice/design.ngspice
 .lib /foss/pdks/ciel/gf180mcu/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
 .lib /foss/pdks/ciel/gf180mcu/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
@@ -146,25 +143,11 @@ C {bsource.sym} -760 150 0 0 {name=B1 VAR=V FUNC="1.65 + 1m * (
 + sin(2*3.14159*9000*time) )" m=1}
 C {gnd.sym} -60 180 0 0 {name=l1 lab=0}
 C {lab_pin.sym} 170 10 1 0 {name=p1 sig_type=std_logic lab=Vbpf}
-C {AURA-Event-Driven-Mixed-Signal-ASIC-for-Acoustic-Pattern-Detection/analog/B04_comparator.sym} 720 50 0 0 {name=x4}
+C {AURA-Event-Driven-Mixed-Signal-ASIC-for-Acoustic-Pattern-Detection/analog/B04_comparator.sym} 720 40 0 0 {name=x4}
 C {vsource.sym} 530 70 0 0 {name=V2 value=0.9 savecurrent=false}
 C {lab_pin.sym} 510 10 1 0 {name=p2 sig_type=std_logic lab=Venv}
 C {lab_pin.sym} 910 40 1 0 {name=p3 sig_type=std_logic lab=Vout}
 C {lab_pin.sym} -210 80 1 0 {name=p4 sig_type=std_logic lab=Vlna}
-C {symbols/pfet_03v3.sym} 690 310 0 0 {name=M1
-L=4u
-W=2u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=pfet_03v3
-spiceprefix=X
-}
 C {AURA-Event-Driven-Mixed-Signal-ASIC-for-Acoustic-Pattern-Detection/analog/B04_LNAv2.sym} -520 100 0 0 {name=x5}
 C {AURA-Event-Driven-Mixed-Signal-ASIC-for-Acoustic-Pattern-Detection/analog/B04_BMR.sym} -650 290 0 0 {name=x3}
 C {symbols/cap_mim_2f0fF.sym} -280 90 3 0 {name=C1

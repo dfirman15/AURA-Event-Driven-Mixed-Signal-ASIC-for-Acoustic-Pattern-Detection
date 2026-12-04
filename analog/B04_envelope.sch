@@ -80,7 +80,7 @@ sa=0 sb=0 sd=0
 model=nfet_03v3
 spiceprefix=X
 }
-C {symbols/cap_mim_2f0fF.sym} 930 -170 2 0 {name=C2
+C {symbols/cap_mim_2f0fF.sym} 930 -170 0 0 {name=C2
 W=10u
 L=10u
 model=cap_mim_2f0fF
