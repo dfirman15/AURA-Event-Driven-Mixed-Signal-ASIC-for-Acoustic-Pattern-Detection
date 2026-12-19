@@ -1,6 +1,6 @@
-spec_blob_sha: 7398a4da36e4d6ad9f9b76c06813b073c9c0ed2f
-source_mapping: build/padframes/B04/project_defs/A/B04_A_pad_map.yaml
-source_padring_def: build/padframes/B04/project_defs/A/B04_A_padring.def
+spec_blob_sha: 781c8681fb7ed87259f9f2f0781f88d103ddd308
+source_mapping: /home/mitch/2026/runs/20261217-1-old/padframes/B04/project_defs/A/B04_A_pad_map.yaml
+source_padring_def: /home/mitch/2026/runs/20261217-1-old/padframes/B04/project_defs/A/B04_A_padring.def
 variant: A
 origin_microns:
 - '350'
@@ -18,6 +18,7 @@ diearea_dbu:
 - 222000
 usable_area: 1232100
 blockages: []
+metal2_blockages: []
 routing_blockage_layers:
 - Metal1
 - Metal2
@@ -1129,7 +1130,7 @@ pins:
     - 153723
 - user_pin_name: sda
   default_project_pin: sda_OE
-  project_pin: sda_OE
+  project_pin: sda_oe
   cell_terminal: OE
   padring_instance: W19
   physical_pad_slot: W19
@@ -1207,7 +1208,7 @@ pins:
     - 153934
 - user_pin_name: sda
   default_project_pin: sda_OUT
-  project_pin: sda_OUT
+  project_pin: sda_out
   cell_terminal: A
   padring_instance: W19
   physical_pad_slot: W19
@@ -1285,7 +1286,7 @@ pins:
     - 154436
 - user_pin_name: sda
   default_project_pin: sda_IN
-  project_pin: sda_IN
+  project_pin: sda_in
   cell_terminal: Y
   padring_instance: W19
   physical_pad_slot: W19
@@ -1466,47 +1467,127 @@ pins:
     - 200
     - 181828
 project_gds_size:
-  source_gds: /Users/kanobailey/chipathon/2026/gds/B04/B04_TOP.gds
+  source_gds: /home/mitch/2026/integration-data/B04/gds/B04_TOP.gds
   top_cell: B04_TOP
-  layer: 0
-  datatype: 0
+  block_type: mixed_signal
   layout_dbu_microns: 0.001
-  rectangle_dbu:
-  - -319375
-  - -287975
-  - 480625
-  - 512025
-  width_microns: '800'
-  height_microns: '800'
+  physical_bbox_dbu:
+  - 50750
+  - 125800
+  - 759300
+  - 891800
+  physical_bbox_microns:
+  - '50.75'
+  - '125.8'
+  - '759.3'
+  - '891.8'
+  prboundary_dbu:
+  - 0
+  - 0
+  - 1110000
+  - 1110000
+  prboundary_microns:
+  - '0'
+  - '0'
+  - '1110'
+  - '1110'
+  width_microns: '708.55'
+  height_microns: '766'
   top_cell_text:
-  - text: Vtrigger
-    layer: 81
-    datatype: 10
-  - text: scl
-    layer: 81
-    datatype: 10
-  - text: sda
-    layer: 81
-    datatype: 10
-  - text: VDD
-    layer: 81
-    datatype: 10
-  - text: Vthreshold
-    layer: 81
-    datatype: 10
-  - text: Vin
-    layer: 81
-    datatype: 10
-  - text: Venvelope
-    layer: 81
-    datatype: 10
-  - text: Vbpf
-    layer: 81
+  - text: en
+    layer: 36
     datatype: 10
   - text: GND
-    layer: 81
+    layer: 36
     datatype: 10
-  - text: en
-    layer: 81
+  - text: VDD
+    layer: 36
+    datatype: 10
+  - text: Vin
+    layer: 36
+    datatype: 10
+  - text: Vbpf
+    layer: 36
+    datatype: 10
+  - text: Venvelope
+    layer: 36
+    datatype: 10
+  - text: Vthreshold
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_CS
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_SL
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_IE
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_OE
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_PU
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_PD
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_OUT
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_PDRV0
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_PDRV1
+    layer: 36
+    datatype: 10
+  - text: Vtrigger_IN
+    layer: 36
+    datatype: 10
+  - text: sda_CS
+    layer: 36
+    datatype: 10
+  - text: sda_SL
+    layer: 36
+    datatype: 10
+  - text: sda_IE
+    layer: 36
+    datatype: 10
+  - text: sda_oe
+    layer: 36
+    datatype: 10
+  - text: sda_PU
+    layer: 36
+    datatype: 10
+  - text: sda_PD
+    layer: 36
+    datatype: 10
+  - text: sda_out
+    layer: 36
+    datatype: 10
+  - text: sda_PDRV0
+    layer: 36
+    datatype: 10
+  - text: sda_PDRV1
+    layer: 36
+    datatype: 10
+  - text: sda_in
+    layer: 36
+    datatype: 10
+  - text: scl_PU
+    layer: 36
+    datatype: 10
+  - text: scl_PD
+    layer: 36
+    datatype: 10
+  - text: scl
+    layer: 36
+    datatype: 10
+  - text: en_PU
+    layer: 36
+    datatype: 10
+  - text: en_PD
+    layer: 36
     datatype: 10
 participant_pin_count: 10

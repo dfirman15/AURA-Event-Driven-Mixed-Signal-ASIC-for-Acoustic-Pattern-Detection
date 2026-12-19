@@ -1,0 +1,7 @@
+* Interface stub generated from B04_A.def
+.subckt B04_A
++ GND VDD Vbpf Venvelope Vin Vthreshold Vtrigger_CS Vtrigger_IE Vtrigger_IN
++ Vtrigger_OE Vtrigger_OUT Vtrigger_PD Vtrigger_PDRV0 Vtrigger_PDRV1 Vtrigger_PU
++ Vtrigger_SL en en_PD en_PU scl scl_PD scl_PU sda_CS sda_IE sda_PD sda_PDRV0
++ sda_PDRV1 sda_PU sda_SL sda_in sda_oe sda_out
+.ends B04_A

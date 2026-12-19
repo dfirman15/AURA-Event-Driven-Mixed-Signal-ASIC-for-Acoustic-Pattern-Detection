@@ -11,6 +11,6 @@
     "LVS_NOFLATTEN": [""],
     "LVS_IGNORE": [""],
     "LVS_SPICE_FILES": ["$UPRJ_ROOT/analog/B04_TOP.spice"],
-    "LVS_VERILOG_FILES": [""],
+    "LVS_VERILOG_FILES": ["$UPRJ_ROOT/analog/digital_top.pnl.v"],
     "LAYOUT_FILE": "$UPRJ_ROOT/gds/$TOP_LAYOUT.gds"
 }
